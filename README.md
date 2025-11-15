@@ -1,2 +1,4 @@
 # Novembro_Louco
-200 Exercícios: 100 de JavaScript e 100 de CSharp
+Nome: Júlio Paulo Altino Luwungu
+Número: 12
+Turma: II12B
